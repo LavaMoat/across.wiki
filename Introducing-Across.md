@@ -125,7 +125,7 @@ that it was really script A that did so.
 
 **Enters `Across`**
 
-## [Allowing Communication Relationship Of Scripts Securely](https://github.com/weizman/across)
+## [Allowing Communication Relationship Of Scripts Securely](https://github.com/lavamoat/across)
 
 In the form of a shim, `Across` when applied in the webpage exposes a new API that allows scripts to exchange
 information with one another securely, and by that I mean it makes sure that a message passed on from script A to script B:
@@ -134,7 +134,7 @@ information with one another securely, and by that I mean it makes sure that a m
 2. **was not tampered** by any other entity. 
 3. **was not read** by any other entity.
 
-(Taken from [`Across` Core Values section](https://github.com/weizman/across/blob/main/README.md#core-values))
+(Taken from [`Across` Core Values section](https://github.com/lavamoat/across/blob/main/README.md#core-values))
 
 Thus allowing scripts to communicate with one another the same way windows can when they use `window.postMessage`!
 
@@ -147,7 +147,7 @@ This model is a solution that is based on a combination of multiple strong capab
 Securely allows `Across` to execute native javascript operations without worrying about them being hijacked by a malicious entity in runtime.
 Such hijack can easily harm `Across` ecosystem and allow a malicious entity to break any one of `Across` core values.
 
-Read more about [Securely](https://github.com/weizman/securely) to better understand how it works.
+Read more about [Securely](https://github.com/lavamoat/securely) to better understand how it works.
 
 ### Snow
 
@@ -159,7 +159,7 @@ any malicious entity can use iframe native functionalities to bypass `Across`'s 
 In order to apply itself within every newborn window, `Across` uses Snow which does exactly that - provided a certain callback, Snow will
 make sure to execute that callback within every newborn window in the web app (in our case, apply `Across`).
 
-Read more about [Snow](https://github.com/weizman/snow) to better understand how it works.
+Read more about [Snow](https://github.com/lavamoat/snow) to better understand how it works.
 
 ### document.currentScript
 
